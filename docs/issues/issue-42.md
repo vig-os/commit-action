@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-14T08:32:46Z
-updated: 2026-12-03T12:40:54Z
+updated: 2026-12-07T18:25:23Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/commit-action/issues/42
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-04T02:46:02.562Z
+synced: 2026-12-08T12:41:58.268Z
 ---
 
 # [Issue 42]: [Dependency Dashboard](https://github.com/vig-os/commit-action/issues/42)
@@ -134,7 +134,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `ts-jest ^29.1.1` → [Updates: `lock file @ 29.4.15`]
  - `tsx ^4.7.0`
  - `typescript ^5.3.2` → [Updates: `^7.0.0`]
- - `typescript-eslint ^8.64.0` → [Updates: `lock file @ 8.74.0`]
+ - `typescript-eslint ^8.64.0` → [Updates: `lock file @ 8.75.0`]
 
 </details>
 
