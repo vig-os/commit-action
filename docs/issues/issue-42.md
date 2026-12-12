@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-14T08:32:46Z
-updated: 2026-12-10T21:29:53Z
+updated: 2026-12-12T02:05:39Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/commit-action/issues/42
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-11T17:28:10.727Z
+synced: 2026-12-12T16:20:37.273Z
 ---
 
 # [Issue 42]: [Dependency Dashboard](https://github.com/vig-os/commit-action/issues/42)
@@ -25,7 +25,7 @@ This issue lists Renovate updates and detected dependencies. Read the [Dependenc
 The following updates have all been created. To force a retry/rebase of any, click on a checkbox below.
 
  - [ ] <!-- rebase-branch=renovate/actions-create-github-app-token-digest -->[chore(deps): update actions/create-github-app-token digest to f418cff](../pull/179)
- - [ ] <!-- rebase-branch=renovate/npm-dev-dependencies -->[build(npm): update npm dev dependencies](../pull/177) (`@types/node`, `eslint`, `globals`, `prettier`, `ts-jest`, `typescript-eslint`)
+ - [ ] <!-- rebase-branch=renovate/npm-dev-dependencies -->[build(npm): update npm dev dependencies](../pull/177) (`@types/node`, `@vercel/ncc`, `eslint`, `globals`, `prettier`, `ts-jest`, `typescript-eslint`)
  - [ ] <!-- rebase-branch=renovate/major-npm-dev-dependencies -->[build(npm): update dependency @types/node to v26](../pull/180)
  - [ ] <!-- rebase-branch=renovate/lock-file-maintenance -->[build(npm): lock file maintenance](../pull/178)
  - [ ] <!-- rebase-all-open-prs -->**Click on this checkbox to rebase all open PRs at once**
@@ -126,8 +126,8 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `@eslint/js ^10.0.1`
  - `@types/jest ^30.0.0`
  - `@types/node ^24.0.0` → [Updates: `lock file @ 24.19.5`, `^26.0.0`]
- - `@vercel/ncc ^0.45.0`
- - `eslint ^10.7.0` → [Updates: `lock file @ 10.16.0`]
+ - `@vercel/ncc ^0.45.0` → [Updates: `lock file @ 0.45.1`]
+ - `eslint ^10.7.0` → [Updates: `lock file @ 10.17.0`]
  - `globals ^17.7.0` → [Updates: `lock file @ 17.15.0`]
  - `jest ^30.4.2`
  - `prettier ^3.1.0` → [Updates: `lock file @ 3.10.2`]
