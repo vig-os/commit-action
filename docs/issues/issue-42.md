@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-14T08:32:46Z
-updated: 2026-12-12T02:05:39Z
+updated: 2026-12-13T02:59:21Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/commit-action/issues/42
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-12T16:20:37.273Z
+synced: 2026-12-13T15:20:26.655Z
 ---
 
 # [Issue 42]: [Dependency Dashboard](https://github.com/vig-os/commit-action/issues/42)
@@ -25,7 +25,7 @@ This issue lists Renovate updates and detected dependencies. Read the [Dependenc
 The following updates have all been created. To force a retry/rebase of any, click on a checkbox below.
 
  - [ ] <!-- rebase-branch=renovate/actions-create-github-app-token-digest -->[chore(deps): update actions/create-github-app-token digest to f418cff](../pull/179)
- - [ ] <!-- rebase-branch=renovate/npm-dev-dependencies -->[build(npm): update npm dev dependencies](../pull/177) (`@types/node`, `@vercel/ncc`, `eslint`, `globals`, `prettier`, `ts-jest`, `typescript-eslint`)
+ - [ ] <!-- rebase-branch=renovate/npm-dev-dependencies -->[build(npm): update npm dev dependencies](../pull/177) (`@types/node`, `@vercel/ncc`, `eslint`, `globals`, `prettier`, `ts-jest`, `tsx`, `typescript-eslint`)
  - [ ] <!-- rebase-branch=renovate/major-npm-dev-dependencies -->[build(npm): update dependency @types/node to v26](../pull/180)
  - [ ] <!-- rebase-branch=renovate/lock-file-maintenance -->[build(npm): lock file maintenance](../pull/178)
  - [ ] <!-- rebase-all-open-prs -->**Click on this checkbox to rebase all open PRs at once**
@@ -132,7 +132,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `jest ^30.4.2`
  - `prettier ^3.1.0` → [Updates: `lock file @ 3.10.2`]
  - `ts-jest ^29.1.1` → [Updates: `lock file @ 29.4.15`]
- - `tsx ^4.7.0`
+ - `tsx ^4.7.0` → [Updates: `lock file @ 4.23.16`]
  - `typescript ^5.3.2` → [Updates: `^7.0.0`]
  - `typescript-eslint ^8.64.0` → [Updates: `lock file @ 8.75.0`]
 
