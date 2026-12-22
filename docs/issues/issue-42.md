@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-14T08:32:46Z
-updated: 2026-12-18T17:49:35Z
+updated: 2026-12-21T23:25:27Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/commit-action/issues/42
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-19T07:18:32.372Z
+synced: 2026-12-22T08:19:34.075Z
 ---
 
 # [Issue 42]: [Dependency Dashboard](https://github.com/vig-os/commit-action/issues/42)
@@ -128,13 +128,13 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `@types/node ^24.0.0` → [Updates: `lock file @ 24.19.5`, `^26.0.0`]
  - `@vercel/ncc ^0.45.0` → [Updates: `lock file @ 0.45.1`]
  - `eslint ^10.7.0` → [Updates: `lock file @ 10.17.0`]
- - `globals ^17.7.0` → [Updates: `lock file @ 17.15.0`]
+ - `globals ^17.7.0` → [Updates: `lock file @ 17.15.1`]
  - `jest ^30.4.2`
  - `prettier ^3.1.0` → [Updates: `lock file @ 3.10.3`]
  - `ts-jest ^29.1.1` → [Updates: `lock file @ 29.4.15`]
  - `tsx ^4.7.0` → [Updates: `lock file @ 4.23.16`]
  - `typescript ^5.3.2` → [Updates: `^7.0.0`]
- - `typescript-eslint ^8.64.0` → [Updates: `lock file @ 8.76.0`]
+ - `typescript-eslint ^8.64.0` → [Updates: `lock file @ 8.77.0`]
 
 </details>
 
