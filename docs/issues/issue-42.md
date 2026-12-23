@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-14T08:32:46Z
-updated: 2026-12-21T23:25:27Z
+updated: 2026-12-22T21:05:05Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/commit-action/issues/42
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-22T08:19:34.075Z
+synced: 2026-12-23T08:10:05.540Z
 ---
 
 # [Issue 42]: [Dependency Dashboard](https://github.com/vig-os/commit-action/issues/42)
@@ -144,5 +144,9 @@ The following updates have all been created. To force a retry/rebase of any, cli
 ---
 
 - [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository
-
+> [!IMPORTANT]
+Mend-hosted Renovate will be moving to a proxy for Maven Central in early 2027.
+>
+>Learn more [about why we're making the change, and the dates we're currently targeting in the announcement thread](https://redirect.github.com/renovatebot/renovate/discussions/48599).
+<hr>
 
